@@ -13,7 +13,7 @@ Typical use-case: embarrassingly parallel code
 ----------------
 You have a piece of code and you must run it many times with different parameters.
 
-For illustration purposes, suppose you want to compute the multiplication x*y for x = [4, 5, 6] and [6, 7, 8], which yields 9 computations.
+For illustration purposes, suppose you want to compute the multiplication x*y for x = [4, 5, 6] and y = [6, 7, 8], which yields 9 computations.
 
 In practice, however, you might have a meteorological model to predict the weather and run it with several initial conditions. Or--more likely in Python--some machine learning algorithm to run under several combinations of hyper-parameters. In any case, you probably have like 1,000 or 10,000 computations.
 
