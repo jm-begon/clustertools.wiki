@@ -53,7 +53,7 @@ You can now do one of the following:
 ### Clusterlib
 Instead of managing 10,000 commands/files, you can do with only one (`my_awesome_launcher.py`):
 ```python
-Import os
+import os
 from clusterlib.scheduler import submit	
 
 if __name__ == "__main__":		
@@ -78,7 +78,6 @@ Note that there are some facilities with clusterlib to save your results in a st
  - Monitoring and managing code is not straightforward
  - Nothing is provided to navigate through results easily
 
-as long as using a third party library, it would be nice to tackle several i
 ### Clustertools
 Clustertools alleviate the need for two files as well as some low level details:
 ```python
@@ -97,7 +96,7 @@ if __name__ == "__main__":
     experiment = Experiment("my_awesome_experiment", param_set, AwesomeComputation)
     Environment(time="10:00", memory="100").run(experiment)
 ```
-You only need to think in term of experiment, computation and results. 
+You only need to think in term of experiment, computations and results. 
 
 As long as using a third party library, the more it does, the better. Here are some other advantages:
  - Monitoring computations is straightforward
