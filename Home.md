@@ -84,11 +84,8 @@ Clustertools alleviate the need for two files as well as some low level details:
 from clustertools import ParameterSet, SlurmEnvironment, Computation, Experiment
 
 class AwesomeComputation(Computation):
-    def run(self, x, y):
-        from clustertools import Result
-        result = Result("Multiply")
+    def run(self, result, x, y):
         result["Multiply"] = x*y
-        return result
 
 
 if __name__ == "__main__":		
