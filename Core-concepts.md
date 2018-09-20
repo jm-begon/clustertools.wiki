@@ -26,3 +26,4 @@ Parameters are generated through a `ParameterSet` instance. The most basic class
 ## Result, Datacube
 
 ## State, Monitor
+![States](https://github.com/jm-begon/clustertools/blob/master/states.svg)
