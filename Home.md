@@ -2,7 +2,7 @@ Clustertools
 ============
 See the [repository](https://github.com/jm-begon/clustertools) for the code.
 
-Clustertools is a framework for running Python code on super computer. It aims at easing the programmers workload by providing the following facilities:
+Clustertools is a framework for running Python code on super computers. It aims at easing the programmers workload by providing the following facilities:
  - Keeping things simple: one file = one experiment, not one set of parameters.
  - Managing the logs and the results.
  - Manipulating the results through an OLAP interface.
